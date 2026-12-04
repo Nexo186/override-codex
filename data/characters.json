@@ -63,12 +63,14 @@
     "first_appearance": "In the Loom Sanctum, watching Naobito with primal intensity.",
     "novels": [
       "Override Zone: The Dark Maiden",
-      "Override Zone: The Blood Tournament"
+      "Override Zone: The Blood Tournament",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Second place? Good. Means I still have someone worth hunting.",
       "Talk less, bleed more. That's how we settle rankings.",
-      "If you can take my hit, I'll finally learn your name."
+      "If you can take my hit, I'll finally learn your name.",
+      "I like the seating. Very honest. Who throws first when the wheels hit England?"
     ],
     "image": "assets/illustrations/12weavers/Asha Nkosi (Beast Weaver).png"
   },
@@ -371,12 +373,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Hierarchy exists so anomalies like you know where to kneel.",
       "This is not entertainment. This is order being disrupted.",
-      "You will respect the rank, even if you outlive it."
+      "You will respect the rank, even if you outlive it.",
+      "That is a commercial route over open water. Explain why the Loom is watching passenger seating charts."
     ],
     "image": "assets/illustrations/12weavers/selene.png"
   },
@@ -406,9 +410,17 @@
     "bio": "A high-tier vampire who tears blood rifts and masks Key signatures with casual elegance. She extracts Leon from the white lockdown, brokers a deal to break Board assets in exchange for protection, and proposes publicly shattering a visible symbol of control to destroy the Board's illusion of coverage. She is bitter that Elara used her as a VIP courier.",
     "first_appearance": "Stepping through a liquid seam of dark, iron-rich blood into the white lockdown, glass of blood in hand.",
     "novels": [
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
-    "quotes": [],
+    "quotes": [
+      "Commercial flight. How democratic of us.",
+      "If any of you start glowing, I'm telling the flight attendant you need juice.",
+      "Public air. Public ears. Finish the geography lesson after wheels down.",
+      "Illusion.",
+      "Kashimo!",
+      "If he punches a hole in the fuselage inside a hallucination, I will be very annoyed."
+    ],
     "image": null
   },
   {
@@ -516,12 +528,19 @@
     "novels": [
       "Override Zone: The Blood Tournament",
       "Override Zone: Cobalt Knight",
-      "Override Zone: The Kurogane Heir"
+      "Override Zone: The Kurogane Heir",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "If you're seeing my afterimage, you're already too slow to win.",
       "Over-Rev isn't speed. It's deciding the finish line's already behind me.",
-      "Rematch? I was born for the rematch."
+      "Rematch? I was born for the rematch.",
+      "I'm just saying, if the wings fall off, I'm not dying hungry.",
+      "You say that like the pilot reports to you.",
+      "OZ5, huh. We haven't even landed and the seating chart already looks like a threat assessment.",
+      "Doesn't smell like Board. Smells like somebody rewrote the room.",
+      "IT NEVER ENDS.",
+      "Un-loop the plane."
     ],
     "image": "assets/illustrations/Kenshi.png"
   },
@@ -610,12 +629,18 @@
     "bio": "A collared bartender in the Ivory Board's Pawn District whose forehead gemstone is the Key of Focus. During the Board's white lockdown Iris Vane extracts him to Neo Haven; Reno removes his Inhibitor Collar, awakening unrestricted cobalt power. He trains in Niro Hart's warded sublevel, learns mana compression, and publicly destroys a Board suppression tower, triggering collars to fail safe. He initially feels his power is 'just a laser' until Niro teaches him to treat it as the one honest thing the system never took.",
     "first_appearance": "Wiping a glass behind the counter in the Underbelly dive bar as the Blood Tournament collapses on the illegal terminal.",
     "novels": [
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Bar's closed. And you're standing in my bar.",
       "I didn't ask for a collar. Or your permission.",
-      "Draw that again and I don't miss twice."
+      "Draw that again and I don't miss twice.",
+      "Beats a hard-light lockdown.",
+      "This is a bad idea.",
+      "The cargo hauler didn't come with two hundred civilians and a beverage cart.",
+      "Where are we going anyway?",
+      "England."
     ],
     "image": "assets/illustrations/cast/leon.png"
   },
@@ -661,12 +686,15 @@
       "Override Zone: The Dark Maiden",
       "Override Zone: The 'Hart' that shall beat",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Time doesn't heal. It simply gives you room to hold the ache correctly.",
       "Compress it. Power is not loud, child, it's dense.",
-      "I've watched this timeline end a dozen ways. Surprise me."
+      "I've watched this timeline end a dozen ways. Surprise me.",
+      "England isn't a vacation. Regulas Shaw just entered the narrative. The Key of Illusions. He's already touched the plane.",
+      "Nothing slipped. You're simply reading the page too early."
     ],
     "image": "assets/illustrations/12weavers/Lucien Moreau (Weaver of Time).png"
   },
@@ -793,12 +821,18 @@
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
       "Override Zone: Cobalt Knight",
-      "Override Zone: The Kurogane Heir"
+      "Override Zone: The Kurogane Heir",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "It's not possession if I already agreed to carry the weight.",
       "Quiet is easier. People don't stare at quiet.",
-      "Analyze first. If I can understand it, I can survive it."
+      "Analyze first. If I can understand it, I can survive it.",
+      "The wings won't fall off.",
+      "We're on a plane, Nemi.",
+      "Then nobody start a fight before descent.",
+      "You're not wrong about the pattern. You're wrong if you think naming it makes you family.",
+      "You're coming with us when we land."
     ],
     "image": "assets/illustrations/cast/naobito_base.png"
   },
@@ -813,12 +847,17 @@
     "bio": "A slender, pale-haired girl isolated in the Ivory Dome, lonely and drawn to Naobito's projection. She is the Key of Hunger but not yet awakened; Hana later confirms she still requires unlocking. Naobito and Soren breach the Dome to extract her; the High Queen lets Naobito stay while Nemimoth escapes with Soren. In Elara's safehouse she recognizes Sylvara as 'sister.'",
     "first_appearance": "Standing alone before a holographic playback of Naobito in the Ivory Dome, reaching through his frozen face.",
     "novels": [
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Infinity is lonely when no one else can see where it ends.",
       "Another sibling woke up. I felt you before I saw you.",
-      "Father worries. I just wait. You'll find me eventually, brother."
+      "Father worries. I just wait. You'll find me eventually, brother.",
+      "If something happensyou stay where I can see you.",
+      "I felt the floor leave.",
+      "Sounds familiar.",
+      "Ready for what?"
     ],
     "image": "assets/illustrations/cast/nemimoth.png"
   },
@@ -899,12 +938,17 @@
     "bio": "A half-scavenged cyborg with a mechanical eye who moves data and fixes problems. He accompanies Leon through the lockdown and extraction, hijacks the VeilNet district feed during the tower attack, and receives the Ivory Board regulator backdoor from the King. Half his body is scavenged because staying 'official' meant staying owned.",
     "first_appearance": "Moving beside Leon through the crowded lower corridors of the Pawn District, mechanical eye scanning the crowd.",
     "novels": [
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Congrats, you just pinged everyone who can kill you from orbit.",
       "Left side's premium, right side's scrapyard. Still shoots though.",
-      "Run smart, not brave. Brave gets registered as debris."
+      "Run smart, not brave. Brave gets registered as debris.",
+      "Democratic is a strong word for recycled oxygen and a pretzel monopoly.",
+      "Congratulations. Short-term memory lives.",
+      "Either we all hallucinated two hundred civiliansor we just entered somebody's preferred reading light.",
+      "I hate that I understood that."
     ],
     "image": "assets/illustrations/proxy.png"
   },
@@ -922,12 +966,17 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Probability of success: 12%. Proceeding anyway.",
       "Efficient. Quiet. Done. No further comment needed.",
-      "Noted. Adjusting for next engagement."
+      "Noted. Adjusting for next engagement.",
+      "Seatbelts. Full duration.",
+      "The pilot reports to physics. I report to Lady Elara. Both prefer you seated.",
+      "Mission parameters did not include literary criticism.",
+      "Orders I choose. Not ones that treat people like ammunition."
     ],
     "image": "assets/illustrations/cast/reno.png"
   },
@@ -1058,12 +1107,18 @@
     "first_appearance": "Shivering in the pit in scavenged tech-gear, moments from being crushed by the Goliath.",
     "novels": [
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Um... if I'm not on the list, does that mean I'm safe or just forgotten?",
       "Please don't call me the secret final boss. I'm really not!",
-      "I just... I don't want to be irrelevant either."
+      "I just... I don't want to be irrelevant either.",
+      "This plane is going to a place called England, Leon. We are going there to track down",
+      "I can't hear them. I can't hear anyone outside us. That's not empty. That's taken.",
+      "That hall isn't empty. Someone passed through carryingnot Board. Not Weaver. Something that remembers being called by a true name. It's still echoing off the tile. Fresh. Within the hour.",
+      "Left at the machine. Then down. The echo drops with the floor.",
+      "It didn't fade. It stopped. Like somebody shut a door that isn't a door."
     ],
     "image": "assets/illustrations/cast/sylvara.png"
   },
@@ -1328,13 +1383,43 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Heehee~ you didn't solve my puzzle, lamb, you invited me in.",
       "Shhh, don't hide those new eyes. I made them just for you.",
-      "You're mine to tease, mine to keep, mine to ruin beautifully~"
+      "You're mine to tease, mine to keep, mine to ruin beautifully~",
+      "Define start.",
+      "Someone just put their fingers on the edge of us, little lamb. Not Board. Not Weaver. Closer. Ruder.",
+      "He's right about one thing, little lamb. Sit. Smile. Pretend the red never happened."
     ],
     "image": "assets/illustrations/cast/yurei.png"
+  },
+  {
+    "name": "Regulas Shaw",
+    "faction": "Independent",
+    "title": "Key of Illusions",
+    "aliases": [
+      "Key of Illusions",
+      "the blindfolded one"
+    ],
+    "role": "New arrival in England Arc; the Key of Illusions Lucien told the Weavers to find.",
+    "bio": "A blindfolded figure who boards the commercial flight to England. Reads constantly, speaks in layered metaphor about Keys, and claims England was always his chapter. Touched the plane itself. According to Lucien, he's the person the Weavers were told to find regarding Cobalt Knight.",
+    "first_appearance": "On the commercial flight to England, seated near Naobito's cluster, holding a book.",
+    "novels": [
+      "Override Zone: England Arc"
+    ],
+    "quotes": [
+      "Funny old prophecy language, isn't it? 'Keys of Infinity.' As if the universe got tired of hiring staff and started emulating them insteadbeings, objects, bad metaphors with teeth. Some of us open. Some of us lock. Some of us rearrange the furniture until the room admits it was wrong. I mostly read. Books are kinder than people and less likely to file a complaint when you rewrite the ending.",
+      "England was always going to be my chapter. You simply arrived on scheduleand very loudly. Blue is a bit much for commercial aviation, darling velocity.",
+      "Eventually. First, introductions that matter. You found the Key of Illusions. Congratulations. Try not to bore me before descent.",
+      "What we all have in common: bad parents. Ones who left. Died on us. Treated us like shoe-mud wiped on a curband other things. Or maybe the author just hates parents in general and hates the mere thought of depicting them.",
+      "Family is such a heavy word. I prefer recurring motif. Less paperwork. Still. Left, dead, cruel, absent, cosmic, corporatpick your flavor. The multiverse raises its strongest instruments in broken houses. It's almost traditional.",
+      "Then your parameters are incomplete.",
+      "Fine. You've suffered enough symbolism for one altitude.",
+      "England, then. Do try to keep up. And do try not to die before I decide which of you is the interesting chapter."
+    ],
+    "image": "assets/illustrations/cast/Regulas.png"
   }
 ]

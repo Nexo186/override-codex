@@ -218,5 +218,25 @@
     "path": "assets/illustrations/cast/yurei_base.png",
     "name": "yurei_base.png",
     "folder": "cast"
+  },
+  {
+    "path": "assets/illustrations/cast/kitsuke.png",
+    "name": "kitsuke.png",
+    "folder": "cast"
+  },
+  {
+    "path": "assets/illustrations/cast/Lirael Thornvine_ Verdant Conclave.png",
+    "name": "Lirael Thornvine_ Verdant Conclave.png",
+    "folder": "cast"
+  },
+  {
+    "path": "assets/illustrations/cast/Nemi.png",
+    "name": "Nemi.png",
+    "folder": "cast"
+  },
+  {
+    "path": "assets/illustrations/cast/Regulas.png",
+    "name": "Regulas.png",
+    "folder": "cast"
   }
 ]

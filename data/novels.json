@@ -22,5 +22,11 @@
     "title": "Override Zone: Cobalt Knight",
     "file": "novel_4.json",
     "paragraphs": 1047
+  },
+  {
+    "id": "novel_5",
+    "title": "Override Zone: England Arc",
+    "file": "novel_5.json",
+    "paragraphs": 408
   }
 ]

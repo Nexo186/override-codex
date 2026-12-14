@@ -413,7 +413,7 @@
     },
     {
       "term": "The red room",
-      "desc": "Regulas Shaw's illusion punishment space: red-tinted, no sky, no exit, chains and joint-height blades and iron crosses. Pain is real even though the room is false — a thousand years compressed into a heartbeat. Used on Knight-Commander Hale."
+      "desc": "Regulas Shaw's illusion punishment space: red-tinted, no sky, no exit, chains and joint-height blades and iron crosses. Pain is real even though the room is false — a thousand years compressed into a heartbeat. Used on Knight-Commander Hale. It is built at full strength only after Regulas removes his eye coverage, dropping his own limiter."
     },
     {
       "term": "Regulas's cropped portraits",
@@ -422,6 +422,10 @@
     {
       "term": "Pawn / Rook / Bishop / Queen (Board ranks)",
       "desc": "Ivory Board force structure seen in England: Pawns run the perimeter, Rooks are heavy second-line suppression units, Bishops watch feeds remotely, Queens do not deploy for a countryside house unless something already went wrong."
+    },
+    {
+      "term": "Regulas's eye coverage — simulated vision",
+      "desc": "Regulas Shaw is not blind. The eye coverage is self-imposed: a limiter and signature. He perceives by simulating vision inside his head through an internal illusion — a maintained construct of space, text, and people that he navigates and reads. Removing the coverage releases the limiter, making his illusions stronger and more direct (the red room used on Knight-Commander Hale only happens after he takes it off)."
     }
   ],
   "rankings": [

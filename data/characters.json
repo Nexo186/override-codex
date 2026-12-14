@@ -70,7 +70,9 @@
       "Second place? Good. Means I still have someone worth hunting.",
       "Talk less, bleed more. That's how we settle rankings.",
       "If you can take my hit, I'll finally learn your name.",
-      "I like the seating. Very honest. Who throws first when the wheels hit England?"
+      "I like the seating. Very honest. Who throws first when the wheels hit England?",
+      "Yes. That. Leave the scars on the lawn. I want to see them try that ring again.",
+      "Tell the Board to send better toys next time. These ones broke too fast."
     ],
     "image": "assets/illustrations/12weavers/Asha Nkosi (Beast Weaver).png"
   },
@@ -129,12 +131,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Fascinating. Your Information Alteration just rewrote my notes as I wrote them.",
       "I need a fresh sample. Don't worry, you'll barely feel the extraction.",
-      "Flesh is just a very cooperative kind of clay."
+      "Flesh is just a very cooperative kind of clay.",
+      "Compression of subjective centuries into seconds… sample the residual cortisol if recovery teams reach the Knight… note the Hollow Shell flight profile… rewrite potential still climbing…"
     ],
     "image": "assets/illustrations/12weavers/thorn.png"
   },
@@ -250,12 +254,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Call a storm and I will answer with a bigger one.",
       "Thunder doesn't ask permission to break the sky.",
-      "Stand firm or be scattered. Your choice."
+      "Stand firm or be scattered. Your choice.",
+      "Aerial corruption ordnance and a gravity Key in the same breath. Efficient."
     ],
     "image": "assets/illustrations/12weavers/freya.png"
   },
@@ -380,7 +386,8 @@
       "Hierarchy exists so anomalies like you know where to kneel.",
       "This is not entertainment. This is order being disrupted.",
       "You will respect the rank, even if you outlive it.",
-      "That is a commercial route over open water. Explain why the Loom is watching passenger seating charts."
+      "That is a commercial route over open water. Explain why the Loom is watching passenger seating charts.",
+      "Duality. Focus. Echoes. Illusion. Hunger adjacent. They are no longer a curiosity. Log the engagement. Raise the classification. And find out which Bishop authorized a countryside recovery against a Key cluster without informing the Loom."
     ],
     "image": "assets/illustrations/12weavers/selene.png"
   },
@@ -419,7 +426,10 @@
       "Public air. Public ears. Finish the geography lesson after wheels down.",
       "Illusion.",
       "Kashimo!",
-      "If he punches a hole in the fuselage inside a hallucination, I will be very annoyed."
+      "If he punches a hole in the fuselage inside a hallucination, I will be very annoyed.",
+      "No time for moral dilemmas, kids.",
+      "I didn't know you could do that.",
+      "Messy. Effective."
     ],
     "image": null
   },
@@ -436,12 +446,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Finally, a meeting that isn't boring enough to put my own flames out.",
       "Burn bright or don't bother showing up at all.",
-      "Oh, Kael, loosen up before you fossilize."
+      "Oh, Kael, loosen up before you fossilize.",
+      "The vampire and the dual Key are learning to share a battlefield. I like the temperature of it."
     ],
     "image": "assets/illustrations/12weavers/isabella.png"
   },
@@ -540,7 +552,10 @@
       "OZ5, huh. We haven't even landed and the seating chart already looks like a threat assessment.",
       "Doesn't smell like Board. Smells like somebody rewrote the room.",
       "IT NEVER ENDS.",
-      "Un-loop the plane."
+      "Un-loop the plane.",
+      "So, Mysterio—who's cleaning up your house?",
+      "Told you someone had to clean up.",
+      "Next."
     ],
     "image": "assets/illustrations/Kenshi.png"
   },
@@ -581,6 +596,29 @@
     "image": null
   },
   {
+    "name": "Knight-Commander Hale",
+    "faction": "Ivory Board",
+    "title": "Knight-Commander",
+    "aliases": [
+      "Hale",
+      "the Knight"
+    ],
+    "role": "Ivory Board forward-element commander; led the mansion perimeter assault in England Arc Ch.16.",
+    "bio": "Ivory Board Knight-Commander who commanded the white-and-gold force that boxed Regulas Shaw's mansion outside London. Ran the 'box first, engage second' perimeter doctrine to 100% before advancing. Captured by Regulas, pulled into a red illusion room of a thousand years of pain compressed into a heartbeat, and left alive but broken on the ridge. Aftermath: Board forward element eliminated as a unit.",
+    "first_appearance": "Chapter 16 — The Box: 'Knight-Commander Hale did not like English rain,' watching the ring close through his tactical monocle.",
+    "novels": [
+      "Override Zone: England Arc"
+    ],
+    "quotes": [
+      "Outer arc report.",
+      "Ring status.",
+      "No engagement until one hundred. If a heat signature leaves the structure early, pin it. Do not chase into open dark. We are not here to collect stories.",
+      "Remember the brief. Board wants recovery if clean. Elimination if not. Hesitation is how Keys walk out of boxes.",
+      "One hundred. Advance on my mark. Quiet feet. No lights. If it moves like a civilian, verify. If it moves like a problem—"
+    ],
+    "image": null
+  },
+  {
     "name": "Kurogane Clan Head",
     "faction": "Other",
     "title": "",
@@ -608,12 +646,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Darling, I didn't pull your strings. I just made you want to dance.",
       "Every thread matters. Even the ones that think they're free.",
-      "How rude to forget me on a list. I'll remember that."
+      "How rude to forget me on a list. I'll remember that.",
+      "They turned a sealed box into open air in under four minutes. The Board's doctrine is outdated."
     ],
     "image": "assets/illustrations/12weavers/elara.png"
   },
@@ -640,7 +680,8 @@
       "This is a bad idea.",
       "The cargo hauler didn't come with two hundred civilians and a beverage cart.",
       "Where are we going anyway?",
-      "England."
+      "England.",
+      "One."
     ],
     "image": "assets/illustrations/cast/leon.png"
   },
@@ -832,7 +873,9 @@
       "We're on a plane, Nemi.",
       "Then nobody start a fight before descent.",
       "You're not wrong about the pattern. You're wrong if you think naming it makes you family.",
-      "You're coming with us when we land."
+      "You're coming with us when we land.",
+      "We don't leave witnesses who can close a ring on the others.",
+      "Reality stayed. The picture didn't."
     ],
     "image": "assets/illustrations/cast/naobito_base.png"
   },
@@ -948,9 +991,45 @@
       "Democratic is a strong word for recycled oxygen and a pretzel monopoly.",
       "Congratulations. Short-term memory lives.",
       "Either we all hallucinated two hundred civiliansor we just entered somebody's preferred reading light.",
-      "I hate that I understood that."
+      "I hate that I understood that.",
+      "That's all of them."
     ],
     "image": "assets/illustrations/proxy.png"
+  },
+  {
+    "name": "Regulas Shaw",
+    "faction": "Independent",
+    "title": "Key of Illusions",
+    "aliases": [
+      "Key of Illusions",
+      "the blindfolded one"
+    ],
+    "role": "New arrival in England Arc; the Key of Illusions Lucien told the Weavers to find.",
+    "bio": "A blindfolded figure who boards the commercial flight to England. Reads constantly, speaks in layered metaphor about Keys, and claims England was always his chapter. Touched the plane itself. According to Lucien, he's the person the Weavers were told to find regarding Cobalt Knight. In Chapter 16 the Ivory Board boxes his English estate; the fight wins but the mansion — the real, ancestral house with the cropped portraits — is destroyed in the battle. He discovers afterward: 'It's gone.'",
+    "first_appearance": "On the commercial flight to England, seated near Naobito's cluster, holding a book.",
+    "novels": [
+      "Override Zone: England Arc"
+    ],
+    "quotes": [
+      "Funny old prophecy language, isn't it? 'Keys of Infinity.' As if the universe got tired of hiring staff and started emulating them insteadbeings, objects, bad metaphors with teeth. Some of us open. Some of us lock. Some of us rearrange the furniture until the room admits it was wrong. I mostly read. Books are kinder than people and less likely to file a complaint when you rewrite the ending.",
+      "England was always going to be my chapter. You simply arrived on scheduleand very loudly. Blue is a bit much for commercial aviation, darling velocity.",
+      "Eventually. First, introductions that matter. You found the Key of Illusions. Congratulations. Try not to bore me before descent.",
+      "What we all have in common: bad parents. Ones who left. Died on us. Treated us like shoe-mud wiped on a curband other things. Or maybe the author just hates parents in general and hates the mere thought of depicting them.",
+      "Family is such a heavy word. I prefer recurring motif. Less paperwork. Still. Left, dead, cruel, absent, cosmic, corporatpick your flavor. The multiverse raises its strongest instruments in broken houses. It's almost traditional.",
+      "Then your parameters are incomplete.",
+      "Fine. You've suffered enough symbolism for one altitude.",
+      "England, then. Do try to keep up. And do try not to die before I decide which of you is the interesting chapter.",
+      "How many?",
+      "Hide. If a soldier finds you—or vice versa—",
+      "Don't just fight them. Kill them.",
+      "Eyes open, Knight.",
+      "Board doctrine assumes the target hesitates. Noted.",
+      "What house?",
+      "…It's gone.",
+      "There is nothing left to clean. There is only the absence of a house.",
+      "Yes. And someone is still going to experience a million years of biopsy. I am simply adding the cost of reconstruction to the invoice."
+    ],
+    "image": "assets/illustrations/cast/Regulas.png"
   },
   {
     "name": "Reno",
@@ -976,7 +1055,12 @@
       "Seatbelts. Full duration.",
       "The pilot reports to physics. I report to Lady Elara. Both prefer you seated.",
       "Mission parameters did not include literary criticism.",
-      "Orders I choose. Not ones that treat people like ammunition."
+      "Orders I choose. Not ones that treat people like ammunition.",
+      "Up. Now. Board soldiers on the perimeter. They're boxing the house before contact.",
+      "Enough to close every exit I marked. Standard Board doctrine. They finish the ring before they announce themselves.",
+      "We move before the box seals, or we fight inside it. Choose fast.",
+      "Silent exits if you have them. If you don't—finish the contact. Board doctrine assumes the target hesitates.",
+      "They're committed now. No more quiet."
     ],
     "image": "assets/illustrations/cast/reno.png"
   },
@@ -1118,7 +1202,9 @@
       "I can't hear them. I can't hear anyone outside us. That's not empty. That's taken.",
       "That hall isn't empty. Someone passed through carryingnot Board. Not Weaver. Something that remembers being called by a true name. It's still echoing off the tile. Fresh. Within the hour.",
       "Left at the machine. Then down. The echo drops with the floor.",
-      "It didn't fade. It stopped. Like somebody shut a door that isn't a door."
+      "It didn't fade. It stopped. Like somebody shut a door that isn't a door.",
+      "Stay out.",
+      "Kill?"
     ],
     "image": "assets/illustrations/cast/sylvara.png"
   },
@@ -1359,12 +1445,14 @@
     "novels": [
       "Override Zone: The Dark Maiden",
       "Override Zone: The Blood Tournament",
-      "Override Zone: Cobalt Knight"
+      "Override Zone: Cobalt Knight",
+      "Override Zone: England Arc"
     ],
     "quotes": [
       "Strength needs no argument. It needs a witness.",
       "Chains don't restrict me. They remind you where you stand.",
-      "Irrelevant. Come back when you can move me."
+      "Irrelevant. Come back when you can move me.",
+      "The kinetic one still hits like a problem. The illusionist… effective. I would not enjoy the red room."
     ],
     "image": "assets/illustrations/12weavers/viktor.png"
   },
@@ -1392,34 +1480,9 @@
       "You're mine to tease, mine to keep, mine to ruin beautifully~",
       "Define start.",
       "Someone just put their fingers on the edge of us, little lamb. Not Board. Not Weaver. Closer. Ruder.",
-      "He's right about one thing, little lamb. Sit. Smile. Pretend the red never happened."
+      "He's right about one thing, little lamb. Sit. Smile. Pretend the red never happened.",
+      "Rain for the white ants, little lamb. Again."
     ],
     "image": "assets/illustrations/cast/yurei.png"
-  },
-  {
-    "name": "Regulas Shaw",
-    "faction": "Independent",
-    "title": "Key of Illusions",
-    "aliases": [
-      "Key of Illusions",
-      "the blindfolded one"
-    ],
-    "role": "New arrival in England Arc; the Key of Illusions Lucien told the Weavers to find.",
-    "bio": "A blindfolded figure who boards the commercial flight to England. Reads constantly, speaks in layered metaphor about Keys, and claims England was always his chapter. Touched the plane itself. According to Lucien, he's the person the Weavers were told to find regarding Cobalt Knight.",
-    "first_appearance": "On the commercial flight to England, seated near Naobito's cluster, holding a book.",
-    "novels": [
-      "Override Zone: England Arc"
-    ],
-    "quotes": [
-      "Funny old prophecy language, isn't it? 'Keys of Infinity.' As if the universe got tired of hiring staff and started emulating them insteadbeings, objects, bad metaphors with teeth. Some of us open. Some of us lock. Some of us rearrange the furniture until the room admits it was wrong. I mostly read. Books are kinder than people and less likely to file a complaint when you rewrite the ending.",
-      "England was always going to be my chapter. You simply arrived on scheduleand very loudly. Blue is a bit much for commercial aviation, darling velocity.",
-      "Eventually. First, introductions that matter. You found the Key of Illusions. Congratulations. Try not to bore me before descent.",
-      "What we all have in common: bad parents. Ones who left. Died on us. Treated us like shoe-mud wiped on a curband other things. Or maybe the author just hates parents in general and hates the mere thought of depicting them.",
-      "Family is such a heavy word. I prefer recurring motif. Less paperwork. Still. Left, dead, cruel, absent, cosmic, corporatpick your flavor. The multiverse raises its strongest instruments in broken houses. It's almost traditional.",
-      "Then your parameters are incomplete.",
-      "Fine. You've suffered enough symbolism for one altitude.",
-      "England, then. Do try to keep up. And do try not to die before I decide which of you is the interesting chapter."
-    ],
-    "image": "assets/illustrations/cast/Regulas.png"
   }
 ]

@@ -3,6 +3,7 @@ const DOCX = {
   novel_2: "2_0 The 'Hart' that shall beat.docx",
   novel_3: "3_0Override Zone the blood tournament.docx",
   novel_4: "4_0Override Zone Cobalt Knight.docx",
+  novel_5: "OZ5_England_Arc.docx",
 };
 const state = {
   characters: [],

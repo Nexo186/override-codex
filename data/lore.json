@@ -402,6 +402,26 @@
     {
       "term": "Copper-Weave Mute Room",
       "desc": "A room shielded by copper-weave and old sigils that blocks telepathy in and out, forcing reliance on ordinary senses."
+    },
+    {
+      "term": "Box first, engage second",
+      "desc": "Ivory Board perimeter doctrine: complete outer and inner rings before contact so the building has no door that leads out. Hale runs it to 100% at Regulas's mansion — and the group breaks the box anyway."
+    },
+    {
+      "term": "Yurei's feathers",
+      "desc": "Black-violet, needle-long spinning charges of Corruption Mana fired from Naobito's six wings in flight. They hunt with mid-air corrections and detonate as violet blooms, leaving craters. Used to delete the Board ring from above in Ch.16."
+    },
+    {
+      "term": "The red room",
+      "desc": "Regulas Shaw's illusion punishment space: red-tinted, no sky, no exit, chains and joint-height blades and iron crosses. Pain is real even though the room is false — a thousand years compressed into a heartbeat. Used on Knight-Commander Hale."
+    },
+    {
+      "term": "Regulas's cropped portraits",
+      "desc": "In Regulas's ancestral mansion, every family portrait is carefully cropped to excise his non-mage father — a shoulder, a sleeve, a face edited out of lineage by policy, not damage."
+    },
+    {
+      "term": "Pawn / Rook / Bishop / Queen (Board ranks)",
+      "desc": "Ivory Board force structure seen in England: Pawns run the perimeter, Rooks are heavy second-line suppression units, Bishops watch feeds remotely, Queens do not deploy for a countryside house unless something already went wrong."
     }
   ],
   "rankings": [
@@ -1001,6 +1021,14 @@
     {
       "name": "Upper Realms (rumored)",
       "desc": "Rumored higher sphere of tournaments, queens, and Keys; source of stories that make servants lower their voices."
+    },
+    {
+      "name": "Regulas Shaw's English estate (destroyed)",
+      "desc": "Dark-stone mansion outside London: iron gate, coat-rack hall, long gallery of cropped family portraits, service corridor, kitchen wing. Boxed by the Ivory Board in Ch.16 and destroyed in the fight — oak doors wrong, lawn cratered, staircase missing. 'There is only the absence of a house.'"
+    },
+    {
+      "name": "Heathrow service corridor (Terminal 5)",
+      "desc": "Cleaning-access side corridor past the vending machine, concrete ramp down under bad fluorescent light. Sylvara lands a true-name echo here — then it is erased, stopped clean like a door that isn't a door."
     }
   ],
   "events": [
@@ -1922,6 +1950,88 @@
         "Jin Kurogane"
       ],
       "novel": "Override Zone: The Kurogane Heir"
+    },
+    {
+      "title": "Chapter 16 — The Box: Board closes the ring on Regulas's mansion",
+      "novel": "Override Zone: England Arc",
+      "summary": "Reno wakes first and spots Ivory Board soldiers boxing the English mansion — outer ring, second ring tighter, no rush. Box first, engage second. Regulas drops the human-blur accessories and tells the group: don't just fight them, kill them. Knight-Commander Hale waits for 100% before advancing.",
+      "participants": [
+        "Reno",
+        "Regulas Shaw",
+        "Knight-Commander Hale",
+        "Naobito Yagami",
+        "Kenshi Kashimo",
+        "Leon Cross",
+        "Iris Vane",
+        "Sylvara Kane",
+        "Nemimoth",
+        "Proxy"
+      ]
+    },
+    {
+      "title": "Chapter 16 — Breach: Leon, Sylvara, Kenshi kill the first three Pawns",
+      "novel": "Override Zone: England Arc",
+      "summary": "At the service door Leon melts the lead Pawn with a compressed Focus beam ('One.'), Sylvara's Echo shriek throws the second through the door ('Stay out.'), and Kenshi's Over-Rev snaps the third Pawn's neck ('Next.').",
+      "participants": [
+        "Leon Cross",
+        "Sylvara Kane",
+        "Kenshi Kashimo"
+      ]
+    },
+    {
+      "title": "Chapter 16 — Above the Ring: Naobito deletes the perimeter from the air",
+      "novel": "Override Zone: England Arc",
+      "summary": "Naobito launches from an upper window, six Corruption wings wide, and rains Yurei's black-violet feather charges on the North, West, and South arcs. Yurei laughs in his head: 'Rain for the white ants, little lamb.'",
+      "participants": [
+        "Naobito Yagami",
+        "Yurei Himura"
+      ]
+    },
+    {
+      "title": "Chapter 16 — Ground: Nemimoth's gravity and Reno's six-shooters open the drive",
+      "novel": "Override Zone: England Arc",
+      "summary": "Nemimoth flings three advancing soldiers with gravity. Iris rakes a soldier's throat after he raises a weapon on Nemi. Reno finishes the cluster with economical paired shots. Proxy later drops the last Rook with a clean center-mass shot.",
+      "participants": [
+        "Nemimoth",
+        "Iris Vane",
+        "Reno",
+        "Proxy"
+      ]
+    },
+    {
+      "title": "Chapter 16 — The red room: Regulas breaks Knight-Commander Hale",
+      "novel": "Override Zone: England Arc",
+      "summary": "Regulas takes Hale from behind, removes the blindfold, and immerses him in a red illusion space: chains, blades, iron crosses, and a thousand years of pain compressed into a heartbeat. Hale survives, aged a century in a breath, no longer useful. Regulas: 'Board doctrine assumes the target hesitates. Noted.'",
+      "participants": [
+        "Regulas Shaw",
+        "Knight-Commander Hale"
+      ]
+    },
+    {
+      "title": "Chapter 16 — What House: the estate is destroyed",
+      "novel": "Override Zone: England Arc",
+      "summary": "After the fight Regulas realizes the mansion — the real family estate with the cropped portraits, not an illusion set — is actually gone. Oak doors hanging wrong, service corridor blackened, violet craters on the lawn. 'There is nothing left to clean. There is only the absence of a house.'",
+      "participants": [
+        "Regulas Shaw",
+        "Kenshi Kashimo",
+        "Naobito Yagami"
+      ]
+    },
+    {
+      "title": "Chapter 16 — The Loom watches: classification raised",
+      "novel": "Override Zone: England Arc",
+      "summary": "All twelve Weavers watch the feed. Asha claps. Elara: 'They turned a sealed box into open air in under four minutes.' Selene orders the engagement logged, classification raised, and the authorizing Bishop identified. Lucien and Kael's older argument continues silently in the background.",
+      "participants": [
+        "Asha Nkosi",
+        "Freya Haldorsdottir",
+        "Isabella Cortez",
+        "Dr. Elias Thorn",
+        "Lady Elara Vane",
+        "Viktor Drago",
+        "High Weaver Selene Arkwright",
+        "Lucien Moreau",
+        "Master Kael Voss"
+      ]
     }
   ],
   "quotes": [
@@ -2364,6 +2474,50 @@
     {
       "speaker": "Haruto Yagami",
       "quote": "Thank you for the thought. It was quieter than most."
+    },
+    {
+      "speaker": "Regulas Shaw",
+      "quote": "Don't just fight them. Kill them."
+    },
+    {
+      "speaker": "Regulas Shaw",
+      "quote": "Board doctrine assumes the target hesitates. Noted."
+    },
+    {
+      "speaker": "Regulas Shaw",
+      "quote": "What house?"
+    },
+    {
+      "speaker": "Naobito Yagami",
+      "quote": "Reality stayed. The picture didn't."
+    },
+    {
+      "speaker": "Knight-Commander Hale",
+      "quote": "Remember the brief. Board wants recovery if clean. Elimination if not. Hesitation is how Keys walk out of boxes."
+    },
+    {
+      "speaker": "Reno",
+      "quote": "They're committed now. No more quiet."
+    },
+    {
+      "speaker": "Kenshi Kashimo",
+      "quote": "So, Mysterio—who's cleaning up your house?"
+    },
+    {
+      "speaker": "Sylvara Kane",
+      "quote": "Stay out."
+    },
+    {
+      "speaker": "Yurei Himura",
+      "quote": "Rain for the white ants, little lamb. Again."
+    },
+    {
+      "speaker": "Asha Nkosi",
+      "quote": "Tell the Board to send better toys next time. These ones broke too fast."
+    },
+    {
+      "speaker": "High Weaver Selene Arkwright",
+      "quote": "They are no longer a curiosity. Log the engagement. Raise the classification."
     }
   ],
   "timeline": [
@@ -2791,6 +2945,41 @@
       "title": "Abduction of Kitsuke",
       "novel": "Override Zone: The Kurogane Heir",
       "summary": "An unknown matte-black operative defeats Kei, sedates Kitsuke, and carries him out; Haruto arrives too late. Kitsuke is held for a master who collects useful winters."
+    },
+    {
+      "title": "Chapter 16 — The Box: Board closes the ring on Regulas's mansion",
+      "novel": "Override Zone: England Arc",
+      "summary": "Reno wakes first and spots Ivory Board soldiers boxing the English mansion — outer ring, second ring tighter, no rush. Box first, engage second. Regulas drops the human-blur accessories and tells the group: don't just fight them, kill them. Knight-Commander Hale waits for 100% before advancing."
+    },
+    {
+      "title": "Chapter 16 — Breach: Leon, Sylvara, Kenshi kill the first three Pawns",
+      "novel": "Override Zone: England Arc",
+      "summary": "At the service door Leon melts the lead Pawn with a compressed Focus beam ('One.'), Sylvara's Echo shriek throws the second through the door ('Stay out.'), and Kenshi's Over-Rev snaps the third Pawn's neck ('Next.')."
+    },
+    {
+      "title": "Chapter 16 — Above the Ring: Naobito deletes the perimeter from the air",
+      "novel": "Override Zone: England Arc",
+      "summary": "Naobito launches from an upper window, six Corruption wings wide, and rains Yurei's black-violet feather charges on the North, West, and South arcs. Yurei laughs in his head: 'Rain for the white ants, little lamb.'"
+    },
+    {
+      "title": "Chapter 16 — Ground: Nemimoth's gravity and Reno's six-shooters open the drive",
+      "novel": "Override Zone: England Arc",
+      "summary": "Nemimoth flings three advancing soldiers with gravity. Iris rakes a soldier's throat after he raises a weapon on Nemi. Reno finishes the cluster with economical paired shots. Proxy later drops the last Rook with a clean center-mass shot."
+    },
+    {
+      "title": "Chapter 16 — The red room: Regulas breaks Knight-Commander Hale",
+      "novel": "Override Zone: England Arc",
+      "summary": "Regulas takes Hale from behind, removes the blindfold, and immerses him in a red illusion space: chains, blades, iron crosses, and a thousand years of pain compressed into a heartbeat. Hale survives, aged a century in a breath, no longer useful. Regulas: 'Board doctrine assumes the target hesitates. Noted.'"
+    },
+    {
+      "title": "Chapter 16 — What House: the estate is destroyed",
+      "novel": "Override Zone: England Arc",
+      "summary": "After the fight Regulas realizes the mansion — the real family estate with the cropped portraits, not an illusion set — is actually gone. Oak doors hanging wrong, service corridor blackened, violet craters on the lawn. 'There is nothing left to clean. There is only the absence of a house.'"
+    },
+    {
+      "title": "Chapter 16 — The Loom watches: classification raised",
+      "novel": "Override Zone: England Arc",
+      "summary": "All twelve Weavers watch the feed. Asha claps. Elara: 'They turned a sealed box into open air in under four minutes.' Selene orders the engagement logged, classification raised, and the authorizing Bishop identified. Lucien and Kael's older argument continues silently in the background."
     }
   ]
 }

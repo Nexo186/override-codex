@@ -1,6 +1,6 @@
 # Override Zone — Codex & Reader
 
-> An interactive codex and online reader for an original novel universe — characters, factions, novels, events, and 48 illustrations — built as a static, dependency-free college project.
+> An interactive codex and online reader for an original novel universe — characters, factions, novels, events, and 48 illustrations — a static, dependency-free web app.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-override--codex.vercel.app-blue?style=for-the-badge)](https://override-codex.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
@@ -14,12 +14,11 @@
 
 ## 📖 What is this?
 
-**Override Zone** is an original fictional universe (four novels, 73 characters, 30+ factions, 58 locations, 85 events). This repo is its interactive codex and reader: a single-page web app that lets anyone browse characters, read the full novels online, view/download illustrations, explore deep lore, and chat with AI-powered character personas.
+**Override Zone** is an original fictional universe (five novels, 74 characters, 30+ factions, 60 locations, 92 events). This repo is its interactive codex and reader: a single-page web app that lets anyone browse characters, read the full novels online, view/download illustrations, explore deep lore, and chat with AI-powered character personas.
 
-It was built to demonstrate frontend skills for a college evaluation — no framework, no build step, no backend. Just HTML, CSS, vanilla JavaScript, and JSON data generated from the source `.docx` manuscripts.
+No framework, no build step, no backend. Just HTML, CSS, vanilla JavaScript, and JSON data generated from the source `.docx` manuscripts.
 
-**Live demo:** https://override-codex.vercel.app  
-**Academic report:** [`academic_evaluation.docx`](academic_evaluation.docx)
+**Live demo:** https://override-codex.vercel.app
 
 ---
 
@@ -28,11 +27,11 @@ It was built to demonstrate frontend skills for a college evaluation — no fram
 | Area | What it does |
 |------|--------------|
 | **🏠 Home** | Universe overview, live stats (characters, novels, illustrations, factions). |
-| **👥 Characters** | 73 characters with portraits, bios, aliases, roles, quotes, and novel appearances. Searchable, filterable by faction, with favorites and prev/next navigation. |
+| **👥 Characters** | 74 characters with portraits, bios, aliases, roles, quotes, and novel appearances. Searchable, filterable by faction, with favorites and prev/next navigation. |
 | **📚 Novels** | All 5 novels readable online with progress bar, font-size controls, in-text search with highlighting, bookmarks, and `.docx` download. |
 | **🖼️ Gallery** | 48 illustrations in a filterable grid with lightbox and per-image download. |
 | **🌍 Lore** | Factions, concepts, locations, timeline/events (grouped & collapsible), power rankings, character relationships, iconic quotes, and dossiers. |
-| **💬 Ask the Codex** | AI chat with character personas. Fast Groq replies via a serverless proxy when `GROQ_API_KEY` is configured, with a free fallback otherwise. Pick a character and converse in their voice. |
+| **💬 Ask the Codex** | AI chat with character personas. Fast Groq replies via a serverless proxy when configured, with a free fallback otherwise. Pick a character and converse in their voice. |
 | **💅 UI/UX** | Dark/light theme, fully responsive, keyboard-friendly, deep links via URL hash (`#/character/niro-hart`), preferences saved in `localStorage`. |
 
 ---
@@ -50,19 +49,7 @@ It was built to demonstrate frontend skills for a college evaluation — no fram
 - JSON — human-readable, version-controllable data layer
 
 **AI**
-- Groq (OpenAI-compatible) via `api/chat.js` serverless proxy — powers "Ask the Codex" when `GROQ_API_KEY` is set; free Pollinations fallback keeps GitHub Pages/local demos working with no key
-
-### Enabling Groq (optional, recommended)
-
-1. Create a key at https://console.groq.com/keys
-2. **Vercel:** Project → Settings → Environment Variables → add `GROQ_API_KEY` (Production), then redeploy. The key is read server-side only and never shipped to the browser.
-3. **Local:** copy `.env.example` to `.env.local`, fill in the key, and run with `vercel dev` (the Python static server cannot run `/api/chat`, so the free fallback is used there).
-
-The repo never contains a real key — `.env*` is gitignored (except `.env.example`).
-
-**Deployment**
-- Any static host: GitHub Pages, Vercel, Netlify
-- Currently hosted on Vercel
+- Groq (OpenAI-compatible) via `api/chat.js` serverless proxy — powers "Ask the Codex" when `GROQ_API_KEY` is set; free Pollinations fallback keeps local demos working with no key
 
 ---
 
@@ -82,20 +69,6 @@ python -m http.server 8000
 
 > `fetch()` requires HTTP, so use a local server rather than opening `index.html` directly from the file system.
 
-### Deploy to GitHub Pages
-1. Push to the `main` branch.
-2. Go to **Settings → Pages**.
-3. Set **Build and deployment → Branch** to `main` / `(root)`.
-4. Your site is live at `https://muhammodnader-design.github.io/override-codex/`.
-
-### Deploy to Vercel (one-click)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/muhammodnader-design/override-codex)
-
-Or via CLI:
-```bash
-vercel --prod
-```
-
 ---
 
 ## 📊 Project Structure
@@ -108,7 +81,7 @@ override-codex/
 ├── js/
 │   └── app.js              # Router, state, renderers, AI chat (~700 lines)
 ├── api/
-│   └── chat.js             # Vercel serverless proxy to Groq (key server-side only)
+│   └── chat.js             # Serverless proxy to Groq (key server-side only)
 ├── data/
 │   ├── characters.json     # 74 characters (bio, quotes, images, aliases)
 │   ├── novels.json         # Novel metadata
@@ -119,7 +92,6 @@ override-codex/
 │   ├── illustrations/      # 48 PNG portraits & scene art
 │   └── novels/             # Original .docx manuscripts (downloadable)
 ├── build_data.py           # Python pipeline: .docx → JSON + image copy
-├── academic_evaluation.docx# Written college evaluation report
 ├── LICENSE                 # MIT
 └── README.md
 ```
@@ -153,7 +125,3 @@ See [`LICENSE`](LICENSE) for code terms.
 **Muhammad Nader**  
 Student · Original fiction & software projects  
 GitHub: [@muhammodnader-design](https://github.com/muhammodnader-design)
-
----
-
-*Built as a college project for academic evaluation. No oral presentation required — see `academic_evaluation.docx` for the written report with per-language breakdowns and annotated code snippets.*

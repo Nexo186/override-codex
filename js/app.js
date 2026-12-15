@@ -625,14 +625,14 @@ function renderAbout() {
     <h2 class="section-title">About Override Zone</h2>
     <div class="card">
       <p>Override Zone is an original fictional universe created by Muhammad Nader. This site is its interactive codex and online reader: browse characters, read the novels, and view the illustrations.</p>
-      <p class="meta">Built as a college project to demonstrate frontend skills: vanilla HTML/CSS/JavaScript, hash routing, data-driven rendering, search, filtering, reading progress, and local storage.</p>
+      <p class="meta">Vanilla HTML/CSS/JavaScript with hash routing, data-driven rendering, search, filtering, reading progress, and local storage.</p>
       <h3 style="margin-top:16px;">Tech</h3>
       <ul>
         <li>HTML5, CSS3 (custom properties, responsive grid)</li>
         <li>Vanilla JavaScript (no framework, no build step)</li>
         <li>Data: JSON generated from .docx (python-docx) + character_lines.txt</li>
         <li>Storage: localStorage (favorites, theme, bookmarks, reading position)</li>
-        <li>Deployable to any static host (GitHub Pages, Netlify, Vercel)</li>
+        <li>Runs from any static file server — no build step</li>
       </ul>
       <h3 style="margin-top:16px;">Credits</h3>
       <p class="meta">Text and illustrations © Muhammad Nader. Character lines are original and voice-matched; not quoted from source.</p>

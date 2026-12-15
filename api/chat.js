@@ -35,7 +35,7 @@ module.exports = async (req, res) => {
     content: String(m.content || "").slice(0, 4000),
   }));
 
-  const model = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
+  const model = process.env.GROQ_MODEL || "qwen/qwen3.8-27b";
 
   try {
     const upstream = await fetch(GROQ_URL, {
@@ -48,7 +48,9 @@ module.exports = async (req, res) => {
         model,
         messages: safeMessages,
         temperature: Math.min(1, Math.max(0, Number(body.temperature ?? 0.8))),
-        max_tokens: Math.min(500, Math.max(50, Number(body.max_tokens ?? 200))),
+        max_tokens: Math.min(800, Math.max(50, Number(body.max_tokens ?? 200))),
+        // Reasoning models (e.g. openai/gpt-oss-*) need a low effort setting to answer promptly.
+        ...(model.includes("gpt-oss") ? { reasoning_effort: "low" } : {}),
       }),
     });
     const data = await upstream.json().catch(() => ({}));

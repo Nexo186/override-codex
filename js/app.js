@@ -531,7 +531,7 @@ function renderChat(rest) {
   const c = state.characters.find(x => slug(x.name) === state.chat.charSlug);
   $app().innerHTML = `
     <h2 class="section-title">Ask the Codex</h2>
-    <p class="meta" style="margin-bottom:12px;">Chat with a character. Powered by free AI (Pollinations). No API key needed. Responses are fictional and may hallucinate.</p>
+    <p class="meta" style="margin-bottom:12px;">Chat with a character. Fast replies via Groq when configured, with a free fallback otherwise.Responses are fictional and may hallucinate.</p>
     <div class="controls">
       <select id="chatChar">${state.characters.map(ch=>`<option value="${slug(ch.name)}" ${slug(ch.name)===state.chat.charSlug?'selected':''}>${ch.name}</option>`).join('')}</select>
       <button class="btn" id="chatClear">Clear chat</button>
@@ -581,14 +581,32 @@ function renderChat(rest) {
       const ch = state.characters.find(x => slug(x.name) === state.chat.charSlug);
       const sys = `You are ${ch.name}, ${ch.title||''}, of the ${ch.faction} faction in the Override Zone universe. Stay in character. Use these quotes as voice reference: ${ch.quotes.join(' | ')}. Background: ${ch.bio||''}. Keep replies under 120 words. Never break character. Never mention being an AI.`;
       const msgs = [{role:'system', content:sys}, ...state.chat.messages.filter(m=>m!==thinking).map(m=>({role:m.role, content:m.content}))];
-      const res = await fetch('https://text.pollinations.ai/openai', {
-        method:'POST',
-        headers:{'Content-Type':'application/json'},
-        body: JSON.stringify({model:'openai', messages:msgs, temperature:0.8, max_tokens:200})
-      });
-      if (!res.ok) throw new Error('HTTP '+res.status);
-      const data = await res.json();
-      const reply = data?.choices?.[0]?.message?.content || data?.choices?.[0]?.text || '...';
+      // Primary: Groq via /api/chat proxy (key stays server-side). Fallback: Pollinations (free, no key) — keeps GitHub Pages/local demos alive.
+      async function callGroq() {
+        const r = await fetch('/api/chat', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({messages:msgs, temperature:0.8, max_tokens:200})
+        });
+        if (!r.ok) throw new Error('groq_'+r.status);
+        const d = await r.json();
+        const t = d?.choices?.[0]?.message?.content;
+        if (!t) throw new Error('groq_empty');
+        return t;
+      }
+      async function callPollinations() {
+        const r = await fetch('https://text.pollinations.ai/openai', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({model:'openai', messages:msgs, temperature:0.8, max_tokens:200})
+        });
+        if (!r.ok) throw new Error('pollinations_'+r.status);
+        const d = await r.json();
+        return d?.choices?.[0]?.message?.content || d?.choices?.[0]?.text || '...';
+      }
+      let reply;
+      try { reply = await callGroq(); }
+      catch (e1) { reply = await callPollinations(); }
       state.chat.messages.pop(); // remove thinking
       state.chat.messages.push({role:'assistant', content:reply.trim()});
     } catch (err) {

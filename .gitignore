@@ -11,6 +11,12 @@ __pycache__/
 .venv/
 venv/
 
+# Environment / secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+.vercel/
+
 # Build artifacts
 extract_*.json
 merge_lore.py
@@ -21,5 +27,3 @@ words_k.txt
 make_extract*.py
 write_json.py
 extract_docx.py
-
-.vercel

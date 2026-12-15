@@ -32,7 +32,7 @@ It was built to demonstrate frontend skills for a college evaluation — no fram
 | **📚 Novels** | All 5 novels readable online with progress bar, font-size controls, in-text search with highlighting, bookmarks, and `.docx` download. |
 | **🖼️ Gallery** | 48 illustrations in a filterable grid with lightbox and per-image download. |
 | **🌍 Lore** | Factions, concepts, locations, timeline/events (grouped & collapsible), power rankings, character relationships, iconic quotes, and dossiers. |
-| **💬 Ask the Codex** | AI chat with character personas (free endpoint, no API key). Pick a character and converse in their voice. |
+| **💬 Ask the Codex** | AI chat with character personas. Fast Groq replies via a serverless proxy when `GROQ_API_KEY` is configured, with a free fallback otherwise. Pick a character and converse in their voice. |
 | **💅 UI/UX** | Dark/light theme, fully responsive, keyboard-friendly, deep links via URL hash (`#/character/niro-hart`), preferences saved in `localStorage`. |
 
 ---
@@ -50,7 +50,15 @@ It was built to demonstrate frontend skills for a college evaluation — no fram
 - JSON — human-readable, version-controllable data layer
 
 **AI**
-- Pollinations (OpenAI-compatible, free, no API key) — powers "Ask the Codex"
+- Groq (OpenAI-compatible) via `api/chat.js` serverless proxy — powers "Ask the Codex" when `GROQ_API_KEY` is set; free Pollinations fallback keeps GitHub Pages/local demos working with no key
+
+### Enabling Groq (optional, recommended)
+
+1. Create a key at https://console.groq.com/keys
+2. **Vercel:** Project → Settings → Environment Variables → add `GROQ_API_KEY` (Production), then redeploy. The key is read server-side only and never shipped to the browser.
+3. **Local:** copy `.env.example` to `.env.local`, fill in the key, and run with `vercel dev` (the Python static server cannot run `/api/chat`, so the free fallback is used there).
+
+The repo never contains a real key — `.env*` is gitignored (except `.env.example`).
 
 **Deployment**
 - Any static host: GitHub Pages, Vercel, Netlify
@@ -99,8 +107,10 @@ override-codex/
 │   └── style.css           # Theming (CSS variables), layout, components
 ├── js/
 │   └── app.js              # Router, state, renderers, AI chat (~700 lines)
+├── api/
+│   └── chat.js             # Vercel serverless proxy to Groq (key server-side only)
 ├── data/
-│   ├── characters.json     # 73 characters (bio, quotes, images, aliases)
+│   ├── characters.json     # 74 characters (bio, quotes, images, aliases)
 │   ├── novels.json         # Novel metadata
 │   ├── novel_1..5.json     # Full novel paragraph arrays
 │   ├── lore.json           # Factions, concepts, locations, events, rankings, quotes
@@ -119,7 +129,7 @@ override-codex/
 ## 🗺️ Roadmap
 
 - [x] 5 novels readable online with progress & bookmarks
-- [x] 73-character codex with search, filter, favorites
+- [x] 74-character codex with search, filter, favorites
 - [x] Illustration gallery with lightbox + download
 - [x] Deep lore section (factions, timeline, rankings, relationships, dossiers)
 - [x] AI character chat ("Ask the Codex")
